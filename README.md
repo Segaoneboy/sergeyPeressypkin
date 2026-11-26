@@ -20,6 +20,7 @@ API на Node.js + PostgreSQL.
 | `index.js` | текущий год + появление карточек при скролле (IntersectionObserver) |
 | `favicon.svg` | иконка сайта |
 | `robots.txt` | индексация + ссылка на sitemap |
+| `sitemap.xml` | карта сайта (одна страница) |
 | `assets/fonts/inter-var.woff2` | Inter, переменный, подмножество Latin + Cyrillic (~107 КБ) |
 | `assets/images/*.webp` | скриншоты проектов 1200×750 |
 | `assets/og-cover.png` | картинка превью 1200×630 для соцсетей и мессенджеров |
