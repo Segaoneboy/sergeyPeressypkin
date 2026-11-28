@@ -2,30 +2,28 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Сергей Пересыпкин — Fullstack-разработчик (React, Next.js, Node.js)</title>
-  <meta name="description" content="Fullstack-разработчик: сайты и веб-приложения на React и Next.js, API на Node.js и PostgreSQL. Фиксирую цену и срок, сдаю с деплоем и документацией. Новосибирск, удалённо.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сергей Пересыпкин — fullstack-разработчик</title>
+  <meta name="description" content="Сергей Пересыпкин — fullstack-разработчик: сайты и веб-приложения на React и Next.js, серверная часть на Node.js и PostgreSQL. Делаю интерфейс, API и базу целиком.">
   <meta name="author" content="Сергей Пересыпкин">
-  <meta name="theme-color" content="#6366f1">
+  <meta name="theme-color" content="#efefef">
   <link rel="canonical" href="https://peressypkin.dev/">
 
-  <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Сергей Пересыпкин">
-  <meta property="og:title" content="Сергей Пересыпкин — Fullstack-разработчик">
-  <meta property="og:description" content="Сайты и веб-приложения на React и Next.js, API на Node.js и PostgreSQL. Фиксированная цена, сдача с деплоем и документацией.">
+  <meta property="og:title" content="Сергей Пересыпкин — fullstack-разработчик">
+  <meta property="og:description" content="Сайты и веб-приложения целиком: интерфейс на React и Next.js, сервер на Node.js, база на PostgreSQL.">
   <meta property="og:url" content="https://peressypkin.dev/">
   <meta property="og:image" content="https://peressypkin.dev/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Сергей Пересыпкин — Fullstack-разработчик">
-  <meta name="twitter:description" content="Сайты и веб-приложения на React и Next.js, API на Node.js и PostgreSQL.">
+  <meta name="twitter:title" content="Сергей Пересыпкин — fullstack-разработчик">
+  <meta name="twitter:description" content="Сайты и веб-приложения целиком: интерфейс, сервер, база данных.">
   <meta name="twitter:image" content="https://peressypkin.dev/assets/og-cover.png">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="favicon.svg">
   <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="index.css">
 
@@ -46,403 +44,165 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Перейти к содержанию</a>
 
-  <header class="header" id="top">
-    <div class="container header__inner">
-      <a class="logo" href="#top" aria-label="Сергей Пересыпкин — на главную">
-        <span class="logo__mark" aria-hidden="true">СП</span>
-        <span class="logo__text">Пересыпкин<span class="logo__dot">.</span></span>
-      </a>
-
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="#services">Услуги</a>
-        <a href="#work">Проекты</a>
-        <a href="#stack">Стек</a>
-        <a href="#process">Как работаю</a>
-        <a href="#about">Обо мне</a>
-      </nav>
-
-      <a class="btn btn--primary btn--sm header__cta" href="https://t.me/sega_oneboy" target="_blank" rel="noopener">
-        Написать
-      </a>
-    </div>
+  <header class="header">
+    <nav aria-label="Основная навигация">
+      <p class="logo"><a href="#top">Сергей <span>Пересыпкин</span></a></p>
+      <ul class="nav-list">
+        <li><a href="#portfolio">Портфолио</a></li>
+        <li><a href="#experience">Опыт</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+      <a class="nav-cta" href="https://t.me/sega_oneboy" target="_blank" rel="noopener">Написать</a>
+    </nav>
   </header>
 
   <main id="main">
-    <!-- HERO -->
     <section class="hero">
-      <div class="container hero__inner">
-        <div class="hero__content">
-          <p class="badge">
-            <span class="badge__dot" aria-hidden="true"></span>
-            Открыт к заказам и удалённой работе
-          </p>
-
-          <h1 class="hero__title">
-            Сергей Пересыпкин<br>
-            <span class="accent">fullstack-разработчик</span>
-          </h1>
-
-          <p class="hero__lead">
-            Делаю сайты и веб-приложения: интерфейс на React и Next.js, API на Node.js,
-            база на PostgreSQL. Фиксирую цену и срок до старта, сдаю с деплоем и короткой
-            документацией — чтобы проект можно было поддерживать без меня.
-          </p>
-
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="https://t.me/sega_oneboy" target="_blank" rel="noopener">
-              Обсудить задачу
-            </a>
-            <a class="btn btn--ghost" href="#work">Смотреть проекты</a>
+      <div class="hero-split">
+        <div class="circle circle_1" aria-hidden="true"></div>
+        <h1 class="hero__title"><span class="hero__accent">Сергей</span> Пересыпкин</h1>
+        <p class="hero__role">fullstack-разработчик — интерфейс, сервер, база данных</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://t.me/sega_oneboy" target="_blank" rel="noopener">Обсудить задачу</a>
+          <a class="btn btn--ghost" href="#portfolio">Смотреть работы</a>
+        </div>
+        <dl class="hero__facts">
+          <div>
+            <dt>опыт</dt>
+            <dd>3 года в разработке</dd>
           </div>
-
-          <dl class="hero__facts">
-            <div>
-              <dt>Опыт</dt>
-              <dd>3+ года в разработке</dd>
-            </div>
-            <div>
-              <dt>Специализация</dt>
-              <dd>React + Node.js, fullstack</dd>
-            </div>
-            <div>
-              <dt>Часовой пояс</dt>
-              <dd>UTC+7, удалённо</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="hero__card" aria-hidden="true">
-          <div class="code-card">
-            <div class="code-card__bar"><span></span><span></span><span></span></div>
-            <pre class="code-card__body"><code><span class="c-key">const</span> developer = {
-  name: <span class="c-str">'Сергей Пересыпкин'</span>,
-  role: <span class="c-str">'fullstack'</span>,
-  frontend: [<span class="c-str">'React'</span>, <span class="c-str">'Next.js'</span>, <span class="c-str">'TS'</span>],
-  backend:  [<span class="c-str">'Node.js'</span>, <span class="c-str">'Express'</span>, <span class="c-str">'Prisma'</span>],
-  db:       [<span class="c-str">'PostgreSQL'</span>, <span class="c-str">'MongoDB'</span>],
-  ships:    <span class="c-bool">true</span>, <span class="c-com">// с тестами и CI</span>
-};</code></pre>
+          <div>
+            <dt>стек</dt>
+            <dd>React + Node.js</dd>
           </div>
-        </div>
+          <div>
+            <dt>пояс</dt>
+            <dd>UTC+7, удалённо</dd>
+          </div>
+        </dl>
       </div>
-    </section>
 
-    <!-- SERVICES -->
-    <section class="section" id="services">
-      <div class="container">
-        <div class="section__head">
-          <p class="section__eyebrow">Услуги</p>
-          <h2 class="section__title">За что можно заплатить</h2>
-          <p class="section__lead">
-            Беру задачи, где нужен один человек на весь продукт: от вёрстки до базы данных.
-          </p>
-        </div>
-
-        <div class="grid grid--services">
-          <article class="card service">
-            <div class="service__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="14" rx="2"/><path d="M2.5 9h19M6 21h12"/></svg>
-            </div>
-            <h3>Лендинги и сайты</h3>
-            <p>
-              Продающая страница на Next.js: адаптив от 360px, быстрая загрузка,
-              формы с валидацией, аналитика, подключение домена.
-            </p>
-            <p class="service__meta">Ориентир: 3–5 дней</p>
-          </article>
-
-          <article class="card service">
-            <div class="service__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
-            </div>
-            <h3>Веб-приложения и дашборды</h3>
-            <p>
-              Таблицы с фильтрами и сортировкой, графики, личные кабинеты, роли доступа.
-              Состояние в URL, понятные состояния загрузки и ошибок.
-            </p>
-            <p class="service__meta">Ориентир: от 7 дней</p>
-          </article>
-
-          <article class="card service">
-            <div class="service__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
-            </div>
-            <h3>API и базы данных</h3>
-            <p>
-              REST на Express, схема и миграции в Prisma, PostgreSQL, JWT с access/refresh,
-              интеграции с внешними сервисами и оплатой.
-            </p>
-            <p class="service__meta">Ориентир: от 5 дней</p>
-          </article>
-
-          <article class="card service">
-            <div class="service__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.8 2.8 0 0 1-4-4l8.4-10.4Z"/><path d="M4 4l4 4"/></svg>
-            </div>
-            <h3>Доработка и поддержка</h3>
-            <p>
-              Правки и багфиксы в существующем проекте, переезд с JS на TypeScript,
-              ускорение загрузки, починка вёрстки на мобильных.
-            </p>
-            <p class="service__meta">Почасовая оплата</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- WORK -->
-    <section class="section section--muted" id="work">
-      <div class="container">
-        <div class="section__head">
-          <p class="section__eyebrow">Проекты</p>
-          <h2 class="section__title">Что уже сделано</h2>
-          <p class="section__lead">
-            У каждого проекта есть живая демо-ссылка — можно открыть и потыкать без регистрации.
-          </p>
-        </div>
-
-        <div class="grid grid--work">
-          <article class="card project reveal">
-            <a class="project__media" href="https://solv-taupe.vercel.app" target="_blank" rel="noopener" aria-label="Открыть демо SolV">
-              <img src="assets/images/solv.webp" width="1200" height="750" loading="lazy" decoding="async"
-                   alt="Лендинг SolV: крупный заголовок «Сертификаты как надо» на тёмном фоне">
-            </a>
-            <div class="project__body">
-              <div class="project__tags">
-                <span>Solana</span><span>Anchor</span><span>Next.js</span>
-              </div>
-              <h3 class="project__title">SolV — RWA-ваучеры на Solana</h3>
-              <p class="project__text">
-                Программа на Anchor: PDA под каждый ваучер, escrow и атомарное погашение
-                без двойного списания. Клиент на Next.js с входом через Privy — без seed-фразы.
-                CI на каждый пуш, программа в devnet.
-              </p>
-              <div class="project__links">
-                <a href="https://solv-taupe.vercel.app" target="_blank" rel="noopener">Демо →</a>
-                <a href="https://github.com/Segaoneboy/SolV" target="_blank" rel="noopener">Код</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card project reveal">
-            <a class="project__media" href="https://runforge-ochre.vercel.app" target="_blank" rel="noopener" aria-label="Открыть демо Runforge">
-              <img src="assets/images/runforge.webp" width="1200" height="750" loading="lazy" decoding="async"
-                   alt="Дашборд Runforge: таблица запусков агентов со статусами, фильтрами и поиском">
-            </a>
-            <div class="project__body">
-              <div class="project__tags">
-                <span>React 19</span><span>TypeScript</span><span>Vitest</span>
-              </div>
-              <h3 class="project__title">Runforge — дашборд запусков агентов</h3>
-              <p class="project__text">
-                Таблица с фильтрами, поиском и сортировкой; состояние живёт в URL, поэтому
-                ссылку на отфильтрованный список можно отправить коллеге. Панель деталей
-                с логами, закрытие по Esc, 6 интеграционных тестов.
-              </p>
-              <div class="project__links">
-                <a href="https://runforge-ochre.vercel.app" target="_blank" rel="noopener">Демо →</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card project reveal">
-            <a class="project__media" href="https://cllario-front.vercel.app" target="_blank" rel="noopener" aria-label="Открыть демо Cllario">
-              <img src="assets/images/cllario.webp" width="1200" height="750" loading="lazy" decoding="async"
-                   alt="Лендинг Cllario: заголовок «AI-платформа для работы над индивидуальными планами развития»">
-            </a>
-            <div class="project__body">
-              <div class="project__tags">
-                <span>Next.js</span><span>Express</span><span>Prisma</span><span>JWT</span>
-              </div>
-              <h3 class="project__title">Cllario — AI-платформа планов развития</h3>
-              <p class="project__text">
-                Полный цикл: API на Express с Prisma и PostgreSQL, вход по JWT с
-                access/refresh-токенами в httpOnly-cookie, генерация планов через Gemini
-                и фронтенд на Next.js с дашбордами под роли. Браузер ходит в API через
-                прокси-роут Next — без CORS и токенов в JS.
-              </p>
-              <div class="project__links">
-                <a href="https://cllario-front.vercel.app" target="_blank" rel="noopener">Демо →</a>
-                <a href="https://github.com/Segaoneboy/cllario-front" target="_blank" rel="noopener">Код</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card project reveal">
-            <a class="project__media" href="https://dashlyt-frontend.vercel.app" target="_blank" rel="noopener" aria-label="Открыть демо DashLyt">
-              <img src="assets/images/dashlyt.webp" width="1200" height="750" loading="lazy" decoding="async"
-                   alt="Лендинг DashLyt: «Управляйте, анализируйте и решайте», карточки модулей">
-            </a>
-            <div class="project__body">
-              <div class="project__tags">
-                <span>Next.js</span><span>Express</span><span>RBAC</span><span>Chart.js</span>
-              </div>
-              <h3 class="project__title">DashLyt — аналитика для проектных команд</h3>
-              <p class="project__text">
-                Командный проект на два разработчика, моя роль — тимлид и бэкенд:
-                авторизация с refresh-токенами, ролевая модель доступа, эндпоинты
-                аналитики и графики загрузки команды.
-              </p>
-              <div class="project__links">
-                <a href="https://dashlyt-frontend.vercel.app" target="_blank" rel="noopener">Демо →</a>
-                <a href="https://github.com/Segaoneboy/dashlyt-frontend" target="_blank" rel="noopener">Код</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <p class="work__more">
-          Больше кода и экспериментов — на
-          <a href="https://github.com/Segaoneboy" target="_blank" rel="noopener">GitHub</a>.
+      <div class="hero-right">
+        <p class="hero__lead">
+          Делаю сайты и веб-приложения целиком — от вёрстки до базы данных.
+          Помогаю бизнесу получать не «красивую картинку», а работающий продукт
+          с понятным интерфейсом и <span class="hero__blue">высокой конверсией</span>.
         </p>
+        <p class="hero__note">Один человек на весь проект: не нужно искать отдельного бэкендера.</p>
       </div>
+
+      <div class="circle circle_2" aria-hidden="true"></div>
     </section>
 
-    <!-- STACK -->
-    <section class="section" id="stack">
-      <div class="container">
-        <div class="section__head">
-          <p class="section__eyebrow">Стек</p>
-          <h2 class="section__title">С чем работаю</h2>
+    <section class="portfolio" id="portfolio">
+      <h2 class="section__h1">Портфолио</h2>
+
+      <div class="slider" aria-roledescription="carousel" aria-label="Проекты">
+        <div class="slider-left">
+          <div class="slider-stage">
+            <img class="slider-img" id="slider-preview" src="assets/images/solv.webp" width="1440" height="900" alt="">
+          </div>
+
+          <div class="slider-caption" aria-live="polite">
+            <div class="slider-caption__top">
+              <h3 id="caption-name">SolV</h3>
+              <span class="slider-caption__meta" id="caption-meta">2026 · dApp на Solana</span>
+            </div>
+            <p id="caption-desc"></p>
+            <ul class="slider-caption__stack" id="caption-stack"></ul>
+            <div class="slider-caption__links" id="caption-links"></div>
+          </div>
         </div>
 
-        <div class="stack">
-          <div class="stack__group">
-            <h3>Frontend</h3>
-            <ul class="chips">
-              <li>TypeScript</li><li>React 19</li><li>Next.js (App Router)</li><li>Tailwind CSS</li>
-              <li>Framer Motion</li><li>Zustand</li><li>TanStack Query</li><li>Vite</li>
-            </ul>
-          </div>
-          <div class="stack__group">
-            <h3>Backend</h3>
-            <ul class="chips">
-              <li>Node.js</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>MongoDB</li>
-              <li>JWT</li><li>REST</li><li>WebSocket</li>
-            </ul>
-          </div>
-          <div class="stack__group">
-            <h3>Качество и инфраструктура</h3>
-            <ul class="chips">
-              <li>Vitest</li><li>React Testing Library</li><li>ESLint</li><li>GitHub Actions</li>
-              <li>Docker</li><li>Vercel</li><li>Git</li><li>Linux</li><li>Figma</li>
-            </ul>
-          </div>
-          <div class="stack__group">
-            <h3>Дополнительно</h3>
-            <ul class="chips">
-              <li>Solana</li><li>Anchor</li><li>Rust</li><li>@solana/web3.js</li><li>Privy</li>
-            </ul>
+        <div class="slider-right">
+          <div class="slider-right-imgs" id="slider-thumbs" data-scrollable></div>
+          <div class="slider-right-arrows">
+            <button class="slider-arrow" type="button" data-dir="-1" aria-label="Предыдущий проект">
+              <img src="assets/icons/arrow-up-solid-full.svg" alt="" width="30" height="30">
+            </button>
+            <button class="slider-arrow" type="button" data-dir="1" aria-label="Следующий проект">
+              <img src="assets/icons/arrow-up-solid-full.svg" alt="" width="30" height="30">
+            </button>
           </div>
         </div>
       </div>
+      <p class="slider-hint">Листай стрелками или клавишами <kbd>↑</kbd> <kbd>↓</kbd>, на телефоне — свайпом. Каждый проект можно открыть.</p>
     </section>
 
-    <!-- PROCESS -->
-    <section class="section section--muted" id="process">
-      <div class="container">
-        <div class="section__head">
-          <p class="section__eyebrow">Как работаю</p>
-          <h2 class="section__title">Процесс без сюрпризов</h2>
-        </div>
-
-        <ol class="steps">
-          <li class="card step">
-            <span class="step__num">01</span>
-            <h3>Разбираю задачу</h3>
-            <p>Задаю вопросы по ТЗ и отвечаю с фиксированной ценой и сроком — обычно в течение дня.</p>
-          </li>
-          <li class="card step">
-            <span class="step__num">02</span>
-            <h3>Согласуем объём</h3>
-            <p>Разбиваю работу на этапы. Вы видите, что получите после каждого этапа, а не только в конце.</p>
-          </li>
-          <li class="card step">
-            <span class="step__num">03</span>
-            <h3>Разработка и прогресс</h3>
-            <p>Показываю результат каждые 1–2 дня: работающую версию, а не «почти готово».</p>
-          </li>
-          <li class="card step">
-            <span class="step__num">04</span>
-            <h3>Сдача и гарантия</h3>
-            <p>Деплой, README и `.env.example`, короткая инструкция. Гарантия 14 дней на свои ошибки.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section" id="about">
-      <div class="container about">
-        <div class="about__text">
-          <p class="section__eyebrow">Обо мне</p>
-          <h2 class="section__title">Коротко</h2>
+    <section class="experience" id="experience">
+      <h2 class="section__h1">Опыт</h2>
+      <div class="experience-grid">
+        <article class="experience-block">
+          <h3>Интерфейс</h3>
           <p>
-            Меня зовут Сергей. Пишу код три года: сначала хакатоны и командные проекты,
-            теперь — коммерческие задачи и собственные продукты. Работаю и с интерфейсом,
-            и с серверной частью, поэтому не приходится искать второго разработчика на API.
+            Вёрстка и фронтенд на React и Next.js: адаптив от 360px, состояния загрузки и ошибок,
+            доступность с клавиатуры. TypeScript и Tailwind, чтобы проект было легко поддерживать.
           </p>
+        </article>
+        <article class="experience-block">
+          <h3>Сервер и данные</h3>
           <p>
-            Сдаю проекты с тестами и CI там, где это оправдано, и без них там, где это
-            трата времени. Люблю понятные интерфейсы и понятный код — чтобы следующий
-            разработчик не проклинал автора.
+            REST API на Express, схема и миграции в Prisma, PostgreSQL. Авторизация по JWT
+            с access и refresh-токенами, роли, интеграции с внешними сервисами.
           </p>
+        </article>
+        <article class="experience-block">
+          <h3>Запуск и интеграции</h3>
           <p>
-            Учусь в НГТУ на «Информатике и вычислительной техники» (2025–2029).
-            Участвовал в Solana-хакатоне с проектом SolV — от программы на Anchor
-            до интерфейса.
+            Довожу до продакшена: деплой, CI, домен, аналитика, приём заявок в Telegram.
+            После сдачи остаётся README и инструкция, чтобы проект жил без меня.
           </p>
-        </div>
-
-        <aside class="card about__card">
-          <h3>Что важно знать до старта</h3>
-          <ul class="checks">
-            <li>Цена и срок фиксируются до начала работы</li>
-            <li>Отвечаю в течение дня, обычно быстрее</li>
-            <li>Правки по своей ошибке — бесплатно, 14 дней</li>
-            <li>Работаю по договорённости с предоплатой 50%</li>
-            <li>Русский — родной, английский — технический B1</li>
-          </ul>
-          <a class="btn btn--primary btn--block" href="https://t.me/sega_oneboy" target="_blank" rel="noopener">
-            Написать в Telegram
-          </a>
-        </aside>
+        </article>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section section--contact" id="contact">
-      <div class="container contact">
-        <h2 class="contact__title">Расскажите задачу — вернусь с оценкой</h2>
-        <p class="contact__lead">
-          Напишите в Telegram или на почту: что нужно сделать, какие сроки и есть ли дизайн.
-          Отвечу с планом, ценой и датой старта.
+    <section class="about-me" id="about">
+      <div class="about-me-block-1">
+        <h2>Обо мне</h2>
+      </div>
+      <div class="about-me-block-2">
+        <p>
+          Меня зовут <span class="about-me__strong">Сергей</span>. Три года пишу код:
+          начинал с хакатонов и командных проектов, сейчас делаю
+          <span class="about-me__blue">сайты и веб-приложения</span> на заказ.
         </p>
-        <div class="contact__actions">
-          <a class="btn btn--primary btn--lg" href="https://t.me/sega_oneboy" target="_blank" rel="noopener">
-            Telegram @sega_oneboy
-          </a>
-          <a class="btn btn--ghost btn--lg" href="mailto:peresypkinwork@gmail.com">
-            peresypkinwork@gmail.com
-          </a>
-        </div>
+        <p>
+          Работаю и с интерфейсом, и с сервером, поэтому проект не встаёт на полпути
+          из-за «а тут нужен бэкендер». Один из проектов — dApp на Solana: программа на Anchor
+          и клиент на Next.js, с тестами и CI.
+        </p>
+        <p>
+          Учусь в НГТУ на «Информатике и вычислительной технике». Люблю понятные интерфейсы
+          и такой код, за который не стыдно перед следующим разработчиком.
+        </p>
+        <p class="about-me__sign">— Сергей, Новосибирск</p>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p class="footer__copy">© <span id="year">2026</span> Сергей Пересыпкин</p>
-      <ul class="footer__links">
-        <li><a href="https://github.com/Segaoneboy" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://t.me/sega_oneboy" target="_blank" rel="noopener">Telegram</a></li>
-        <li><a href="https://www.linkedin.com/in/sergey-peressypkin-97b0332b4" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="mailto:peresypkinwork@gmail.com">Email</a></li>
-      </ul>
+  <footer class="footer" id="contacts">
+    <h2 class="section__h1">Контакты</h2>
+    <p class="footer__lead">Хотите поработать вместе или просто обсудить идею? Напишите — отвечаю в течение дня.</p>
+    <p class="footer__mail"><a href="mailto:peresypkinwork@gmail.com">peresypkinwork@gmail.com</a></p>
+    <div class="icons">
+      <a href="https://t.me/sega_oneboy" target="_blank" rel="noopener" aria-label="Telegram">
+        <img src="assets/icons/telegram.svg" alt="" width="50" height="50">
+      </a>
+      <a href="https://github.com/Segaoneboy" target="_blank" rel="noopener" aria-label="GitHub">
+        <img src="assets/icons/github.svg" alt="" width="50" height="50">
+      </a>
+      <a href="https://www.linkedin.com/in/sergey-peressypkin-97b0332b4" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <img src="assets/icons/linkedin.svg" alt="" width="50" height="50">
+      </a>
+      <a href="mailto:peresypkinwork@gmail.com" aria-label="Электронная почта">
+        <img src="assets/icons/gmail.svg" alt="" width="50" height="50">
+      </a>
     </div>
+    <p class="footer__copy">© <span id="year">2026</span> Сергей Пересыпкин</p>
   </footer>
 
   <script src="index.js"></script>
